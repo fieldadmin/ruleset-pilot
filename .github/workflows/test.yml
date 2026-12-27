@@ -15,4 +15,4 @@ jobs:
     timeout-minutes: 2
     steps:
       - name: Synthetic test
-        run: exit 0
+        run: exit 1
